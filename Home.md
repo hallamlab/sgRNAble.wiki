@@ -5,10 +5,10 @@ __sgRNAble__ is a CRISPR-Cas9 single guide RNA (sgRNA) design tool, for high-tho
 ## Basic Usage
 
 ```
- sgrnable [-h] -t TARGET_SEQUENCE -g GENOME_SEQUENCE
+ sgrnable -t TARGET_SEQUENCE.fasta -g GENOME_SEQUENCE.fasta
           [GENOME_SEQUENCE ...] [-a AZIMUTH_CUTOFF]
-          [-c COPY_NUMBER [COPY_NUMBER ...]] [-p PURPOSE]
-          [-o OUTPUT_DIR] [-th NUM_THREADS] [-m MAX_MEMORY] [-v]
+          [-c COPY_NUMBER [COPY_NUMBER ...]] [-o OUTPUT_DIR]
+          [-th NUM_THREADS] [-m MAX_MEMORY] [-v]
 ```
 
 ## Documentation
