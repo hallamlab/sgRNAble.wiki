@@ -35,7 +35,6 @@ All associated documentation for the current release is accessible in the links 
 * **[Advanced usage](https://github.com/hallamlab/sgRNAble/wiki/4.-Advanced-usage)**
     * [Overview](https://github.com/hallamlab/sgRNAble/wiki/4.-Advanced-usage#overview) - Overview of advanced sgRNAble applications
     * [Genome-wide sgRNA libary design](https://github.com/hallamlab/sgRNAble/wiki/4.-Advanced-usage#genome-wide-sgrna-libary-design) - How can I design a genome-wide sgRNA library?
-    * [Designing sgRNAs for library of host genomes](https://github.com/hallamlab/sgRNAble/wiki/4.-Advanced-usage#designing-sgrnas-for-library-of-host-genomes) - How can I design sgRNA for a library of variable host genomes in high-throughput?
 
 
 * **[Glossary](https://github.com/hallamlab/sgRNAble/wiki/5.-Glossary)** - Concept Definitions.
