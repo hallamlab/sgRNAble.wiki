@@ -37,7 +37,7 @@ All associated documentation for the current release is accessible in the links 
     * [Genome-wide sgRNA libary design](https://github.com/hallamlab/sgRNAble/wiki/4.-Advanced-usage#genome-wide-sgrna-libary-design) - How can I design a genome-wide sgRNA library?
 
 
-* **[Contributing](https://github.com/hallamlab/sgRNAble/wiki/6.-Contributing)** - Contribution guide for sgRNAble developers.
+* **[Contributing](https://github.com/hallamlab/sgRNAble/wiki/5.Contributing)** - Contribution guide for sgRNAble developers.
 
 * **[Glossary](https://github.com/hallamlab/sgRNAble/wiki/5.-Glossary)** - Concept Definitions.
 
